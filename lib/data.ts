@@ -1526,6 +1526,426 @@ export const cities: City[] = [
     avgHomeAge: "1950s-1980s",
     commonHomeStyles: ["Beach Cottage", "Ranch", "Colonial", "Cape Cod"]
   },
+  {
+    slug: "berlin",
+    name: "Berlin",
+    county: "Worcester",
+    population: 3158,
+    region: "Central MA",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Berlin is a town in Worcester County, Massachusetts, with about 3,158 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "blackstone",
+    name: "Blackstone",
+    county: "Worcester",
+    population: 9208,
+    region: "Central MA",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Blackstone is a town in Worcester County, Massachusetts, with about 9,208 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "bolton",
+    name: "Bolton",
+    county: "Worcester",
+    population: 5665,
+    region: "Route 2 Corridor",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Bolton is a town in Worcester County, Massachusetts, with about 5,665 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "boxborough",
+    name: "Boxborough",
+    county: "Middlesex",
+    population: 5506,
+    region: "MetroWest",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Boxborough is a town in Middlesex County, Massachusetts, with about 5,506 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "boylston",
+    name: "Boylston",
+    county: "Worcester",
+    population: 4849,
+    region: "Central MA",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Boylston is a town in Worcester County, Massachusetts, with about 4,849 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "carlisle",
+    name: "Carlisle",
+    county: "Middlesex",
+    population: 5237,
+    region: "MetroWest",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Carlisle is a town in Middlesex County, Massachusetts, with about 5,237 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "charlton",
+    name: "Charlton",
+    county: "Worcester",
+    population: 13315,
+    region: "Central MA",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Charlton is a town in Worcester County, Massachusetts, with about 13,315 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "clinton",
+    name: "Clinton",
+    county: "Worcester",
+    population: 15428,
+    region: "Central MA",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Clinton is a town in Worcester County, Massachusetts, with about 15,428 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "dudley",
+    name: "Dudley",
+    county: "Worcester",
+    population: 11921,
+    region: "Central MA",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Dudley is a town in Worcester County, Massachusetts, with about 11,921 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "foxborough",
+    name: "Foxborough",
+    county: "Norfolk",
+    population: 18618,
+    region: "South of Boston",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Foxborough is a town in Norfolk County, Massachusetts, with about 18,618 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "harvard",
+    name: "Harvard",
+    county: "Worcester",
+    population: 6851,
+    region: "Route 2 Corridor",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Harvard is a town in Worcester County, Massachusetts, with about 6,851 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "lancaster",
+    name: "Lancaster",
+    county: "Worcester",
+    population: 8441,
+    region: "Route 2 Corridor",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Lancaster is a town in Worcester County, Massachusetts, with about 8,441 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "lincoln",
+    name: "Lincoln",
+    county: "Middlesex",
+    population: 7014,
+    region: "MetroWest",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Lincoln is a town in Middlesex County, Massachusetts, with about 7,014 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "lynn",
+    name: "Lynn",
+    county: "Essex",
+    population: 101253,
+    region: "North Shore",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Lynn is a town in Essex County, Massachusetts, with about 101,253 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "malden",
+    name: "Malden",
+    county: "Middlesex",
+    population: 66263,
+    region: "Boston Metro",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Malden is a town in Middlesex County, Massachusetts, with about 66,263 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "maynard",
+    name: "Maynard",
+    county: "Middlesex",
+    population: 10746,
+    region: "MetroWest",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Maynard is a town in Middlesex County, Massachusetts, with about 10,746 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "medford",
+    name: "Medford",
+    county: "Middlesex",
+    population: 59659,
+    region: "Boston Metro",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Medford is a town in Middlesex County, Massachusetts, with about 59,659 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "melrose",
+    name: "Melrose",
+    county: "Middlesex",
+    population: 29817,
+    region: "Boston Metro",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Melrose is a town in Middlesex County, Massachusetts, with about 29,817 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "norfolk",
+    name: "Norfolk",
+    county: "Norfolk",
+    population: 11662,
+    region: "South of Boston",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Norfolk is a town in Norfolk County, Massachusetts, with about 11,662 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "oxford",
+    name: "Oxford",
+    county: "Worcester",
+    population: 13347,
+    region: "Central MA",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Oxford is a town in Worcester County, Massachusetts, with about 13,347 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "saugus",
+    name: "Saugus",
+    county: "Essex",
+    population: 28521,
+    region: "North Shore",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Saugus is a town in Essex County, Massachusetts, with about 28,521 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "sharon",
+    name: "Sharon",
+    county: "Norfolk",
+    population: 18575,
+    region: "South of Boston",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Sharon is a town in Norfolk County, Massachusetts, with about 18,575 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "stow",
+    name: "Stow",
+    county: "Middlesex",
+    population: 7174,
+    region: "MetroWest",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Stow is a town in Middlesex County, Massachusetts, with about 7,174 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "wakefield",
+    name: "Wakefield",
+    county: "Middlesex",
+    population: 27090,
+    region: "North Shore",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Wakefield is a town in Middlesex County, Massachusetts, with about 27,090 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "walpole",
+    name: "Walpole",
+    county: "Norfolk",
+    population: 26384,
+    region: "South of Boston",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Walpole is a town in Norfolk County, Massachusetts, with about 26,384 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "webster",
+    name: "Webster",
+    county: "Worcester",
+    population: 17776,
+    region: "Central MA",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Webster is a town in Worcester County, Massachusetts, with about 17,776 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "west-boylston",
+    name: "West Boylston",
+    county: "Worcester",
+    population: 7877,
+    region: "Central MA",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "West Boylston is a town in Worcester County, Massachusetts, with about 7,877 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
+  {
+    slug: "wrentham",
+    name: "Wrentham",
+    county: "Norfolk",
+    population: 12178,
+    region: "South of Boston",
+    paintingChallenges: [
+      "Freeze-thaw cycles and humidity wear down exterior paint",
+      "Older homes need careful surface preparation before painting",
+      "Seasonal weather limits the best window for exterior work"
+    ],
+    localFacts: "Wrentham is a town in Norfolk County, Massachusetts, with about 12,178 residents (2020 Census).",
+    avgHomeAge: "",
+    commonHomeStyles: ["Colonial", "Cape Cod", "Ranch"]
+  },
 ];
 
 // ============================================
