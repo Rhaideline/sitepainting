@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
-  Phone,
+  Send,
   ArrowRight,
   Calendar,
   Clock,
@@ -279,11 +279,11 @@ export default async function BlogArticlePage({ params }: Props) {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="tel:+17743415233"
+                href="/contact"
                 className="inline-flex items-center justify-center gap-2 bg-white text-[#1C1F2E] font-bold py-3 px-6 rounded-full hover:bg-gray-100 transition-all"
               >
-                <Phone size={18} />
-                {businessInfo.phone}
+                <Send size={18} />
+                Get a Free Estimate
               </a>
               <Link
                 href="/contact"

@@ -11,7 +11,7 @@ import {
   services,
 } from "@/lib/data";
 import {
-  Phone,
+  Send,
   MapPin,
   Shield,
   Star,
@@ -108,7 +108,6 @@ function generateSchema(city: any, service: any) {
         image: "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695a97fe6e700e1a414da216.svg",
         description: `Professional ${service.name.toLowerCase()} services in ${city.name}, MA`,
         url: `https://masspainter.pro/ma/${city.slug}/${service.slug}`,
-        telephone: businessInfo.phoneFormatted,
         email: businessInfo.email,
         address: {
           "@type": "PostalAddress",
@@ -220,10 +219,10 @@ const serviceIcons: Record<string, any> = {
 
 // Service image mapping
 const serviceImages: Record<string, string> = {
-  "interior-painting": "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad1a7edb8a226dcd5b69f.png",
-  "exterior-painting": "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad0ef3ccdd6a866021204.png",
-  "cabinet-refinishing": "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad202edb8a223b9d5c8c9.png",
-  "commercial-painting": "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad3283ccdd6426a027fb6.png",
+  "interior-painting": "https://images.pexels.com/photos/5691610/pexels-photo-5691610.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "exterior-painting": "https://images.pexels.com/photos/1917849/pexels-photo-1917849.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "cabinet-refinishing": "https://images.pexels.com/photos/94865/pexels-photo-94865.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "commercial-painting": "https://images.pexels.com/photos/31544574/pexels-photo-31544574.jpeg?auto=compress&cs=tinysrgb&w=1200",
 };
 
 // Service color mapping
@@ -321,11 +320,11 @@ export default function CityServicePage({
                     <ArrowRight size={20} />
                   </a>
                   <a
-                    href="tel:+17743415233"
+                    href="#quote"
                     className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-bold py-4 px-8 rounded-full text-lg transition-all border border-white/20"
                   >
-                    <Phone size={20} />
-                    Call Now
+                    <Send size={20} />
+                    Get Free Estimate
                   </a>
                 </div>
 
@@ -603,7 +602,7 @@ export default function CityServicePage({
                     title="Free Estimate Form"
                   />
                   <p className="text-center text-gray-500 text-xs mt-3">
-                    Or call us: <a href="tel:+17743415233" className="text-emerald-600 font-medium">{businessInfo.phone}</a>
+                    Or <a href="#quote" className="text-emerald-600 font-medium">Get a Free Estimate</a>
                   </p>
                 </div>
               </div>
@@ -723,11 +722,11 @@ export default function CityServicePage({
                       Get Directions
                     </a>
                     <a
-                      href={`tel:${businessInfo.phoneRaw}`}
+                      href="#quote"
                       className="flex-1 inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-medium py-2 px-4 rounded-lg transition-all text-sm"
                     >
-                      <Phone size={16} />
-                      Call Now
+                      <Send size={16} />
+                      Get Free Estimate
                     </a>
                   </div>
                 </div>
@@ -754,11 +753,11 @@ export default function CityServicePage({
                 <ArrowRight size={20} />
               </a>
               <a
-                href="tel:+17743415233"
+                href="#quote"
                 className="inline-flex items-center justify-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white font-bold py-4 px-8 rounded-full text-lg transition-all"
               >
-                <Phone size={20} />
-                {businessInfo.phone}
+                <Send size={20} />
+                Get a Free Estimate
               </a>
             </div>
           </div>

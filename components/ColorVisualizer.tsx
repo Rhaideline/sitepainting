@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Phone, Sparkles, Check, Palette, MousePointer } from "lucide-react";
+import { Send, Sparkles, Check, Palette, MousePointer } from "lucide-react";
 import { businessInfo } from "@/lib/data";
 
 // 2025 trending paint colors with real brand names
@@ -328,10 +328,10 @@ export default function ColorVisualizer() {
                 Our color experts can bring large samples to your home for a true-to-life preview in your actual lighting conditions.
               </p>
               <a
-                href={`tel:${businessInfo.phoneRaw}`}
+                href="#quote"
                 className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3 px-6 rounded-full transition-all text-sm"
               >
-                <Phone size={16} />
+                <Send size={16} />
                 Schedule Free Color Consultation
               </a>
             </div>

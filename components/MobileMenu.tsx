@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { Menu, X, Phone, ChevronDown, Home, Paintbrush, Building2, PaintBucket } from "lucide-react";
+import { Menu, X, Send, ChevronDown, Home, Paintbrush, Building2, PaintBucket } from "lucide-react";
 import { businessInfo, services } from "@/lib/data";
 
 export default function MobileMenu() {
@@ -126,11 +126,11 @@ export default function MobileMenu() {
             {/* CTA Button */}
             <div className="p-4 border-t border-gray-200">
               <a
-                href={`tel:${businessInfo.phoneRaw}`}
+                href="#quote"
                 className="flex items-center justify-center gap-2 w-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-4 px-6 rounded-full transition-all shadow-lg"
               >
-                <Phone size={20} />
-                {businessInfo.phone}
+                <Send size={20} />
+                Get a Free Estimate
               </a>
               <p className="text-center text-gray-500 text-sm mt-3">
                 Free Estimates Available

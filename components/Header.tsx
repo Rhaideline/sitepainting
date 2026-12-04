@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Phone, Mail, MapPin, Home, Paintbrush, PaintBucket, Building2, CheckCircle2, ArrowRight } from "lucide-react";
+import { Send, Mail, MapPin, Home, Paintbrush, PaintBucket, Building2, CheckCircle2, ArrowRight } from "lucide-react";
 import { businessInfo } from "@/lib/data";
 import MobileMenu from "./MobileMenu";
 
@@ -27,9 +27,9 @@ export default function Header({ currentPage }: HeaderProps) {
                 {businessInfo.email}
               </a>
             </div>
-            <a href={`tel:${businessInfo.phoneRaw}`} className="flex items-center gap-2 font-semibold hover:text-white/80 transition-colors">
-              <Phone size={14} />
-              {businessInfo.phone}
+            <a href="#quote" className="flex items-center gap-2 font-semibold hover:text-white/80 transition-colors">
+              <Send size={14} />
+              Get a Free Estimate
             </a>
           </div>
         </div>
@@ -165,11 +165,11 @@ export default function Header({ currentPage }: HeaderProps) {
             {/* CTA Button */}
             <div className="hidden lg:flex items-center gap-4">
               <a
-                href={`tel:${businessInfo.phoneRaw}`}
+                href="#quote"
                 className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3 px-6 rounded-full transition-all shadow-lg shadow-emerald-500/25 hover:shadow-emerald-500/40"
               >
-                <Phone size={18} />
-                {businessInfo.phone}
+                <Send size={18} />
+                Get a Free Estimate
               </a>
             </div>
 

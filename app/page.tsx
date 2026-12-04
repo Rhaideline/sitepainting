@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import {
-  Phone,
+  Send,
   Mail,
   MapPin,
   Shield,
@@ -35,7 +35,7 @@ import ColorVisualizer from "@/components/ColorVisualizer";
 // ============================================
 export const metadata: Metadata = {
   title: "Mass Painters Pro | #1 Professional Painting Contractor in Massachusetts",
-  description: "Massachusetts' trusted painting professionals. Interior, exterior, cabinet refinishing & commercial painting. Serving 100+ MA cities. Licensed, insured, 5-year warranty. Free estimates: (774) 341-5233",
+  description: "Massachusetts' trusted painting professionals. Interior, exterior, cabinet refinishing & commercial painting. Serving 100+ MA cities. Licensed, insured, 5-year warranty. Request your free estimate online.",
   keywords: [
     "painting contractor massachusetts",
     "house painters near me",
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad3283ccdd6426a027fb6.png",
+        url: "https://images.pexels.com/photos/31544574/pexels-photo-31544574.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "Mass Painters Pro - Professional Painting Services in Massachusetts",
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Mass Painters Pro | Professional Painting Contractor in Massachusetts",
     description: "Massachusetts' trusted painting professionals. Interior, exterior, cabinet refinishing & commercial painting. Free estimates!",
-    images: ["https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad3283ccdd6426a027fb6.png"],
+    images: ["https://images.pexels.com/photos/31544574/pexels-photo-31544574.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
   alternates: {
     canonical: "https://masspainter.pro",
@@ -101,7 +101,6 @@ const jsonLd = {
       legalName: businessInfo.legalName,
       description: "Professional painting services for homes and businesses throughout Massachusetts. Interior painting, exterior painting, cabinet refinishing, and commercial painting.",
       url: "https://masspainter.pro",
-      telephone: businessInfo.phoneFormatted,
       email: businessInfo.email,
       image: "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695a97fe6e700e1a414da216.svg",
       logo: "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695a97fe6e700e1a414da216.svg",
@@ -186,8 +185,7 @@ const jsonLd = {
       logo: "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695a97fe6e700e1a414da216.svg",
       contactPoint: {
         "@type": "ContactPoint",
-        telephone: businessInfo.phoneFormatted,
-        contactType: "customer service",
+          contactType: "customer service",
         availableLanguage: ["English", "Portuguese", "Spanish"],
       },
     },
@@ -289,9 +287,9 @@ export default function HomePage() {
                   {businessInfo.email}
                 </a>
               </div>
-              <a href={`tel:${businessInfo.phoneRaw}`} className="flex items-center gap-2 font-semibold hover:text-white/80 transition-colors">
-                <Phone size={14} />
-                {businessInfo.phone}
+              <a href="#quote" className="flex items-center gap-2 font-semibold hover:text-white/80 transition-colors">
+                <Send size={14} />
+                Get a Free Estimate
               </a>
             </div>
           </div>
@@ -411,11 +409,11 @@ export default function HomePage() {
               {/* CTA Button */}
               <div className="hidden lg:flex items-center gap-4">
                 <a
-                  href={`tel:${businessInfo.phoneRaw}`}
+                  href="#quote"
                   className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3 px-6 rounded-full transition-all shadow-lg shadow-emerald-500/25 hover:shadow-emerald-500/40"
                 >
-                  <Phone size={18} />
-                  {businessInfo.phone}
+                  <Send size={18} />
+                  Get a Free Estimate
                 </a>
               </div>
 
@@ -471,11 +469,11 @@ export default function HomePage() {
                 {/* CTA Buttons */}
                 <div className="flex flex-col sm:flex-row gap-4 mb-8">
                   <a
-                    href={`tel:${businessInfo.phoneRaw}`}
+                    href="#quote"
                     className="inline-flex items-center justify-center gap-3 bg-emerald-500 hover:bg-emerald-400 text-white font-bold py-4 px-8 rounded-full text-lg transition-all shadow-xl shadow-emerald-500/30 hover:scale-105"
                   >
-                    <Phone size={22} />
-                    Call {businessInfo.phone}
+                    <Send size={22} />
+                    Get a Free Estimate
                   </a>
                   <a
                     href="#quote"
@@ -509,7 +507,7 @@ export default function HomePage() {
                   {/* Main Image */}
                   <div className="rounded-3xl overflow-hidden shadow-2xl shadow-black/40">
                     <Image
-                      src="https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad3283ccdd6426a027fb6.png"
+                      src="https://images.pexels.com/photos/31544574/pexels-photo-31544574.jpeg?auto=compress&cs=tinysrgb&w=1200"
                       alt="Professional painting services in Massachusetts"
                       width={600}
                       height={450}
@@ -649,7 +647,7 @@ export default function HomePage() {
               <div className="relative">
                 <div className="rounded-3xl overflow-hidden shadow-xl">
                   <Image
-                    src="https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad8f105b511665630cfba.png"
+                    src="https://images.pexels.com/photos/6474471/pexels-photo-6474471.jpeg?auto=compress&cs=tinysrgb&w=1200"
                     alt="Mass Painters Pro team at work"
                     width={600}
                     height={450}
@@ -786,7 +784,7 @@ export default function HomePage() {
                 <span>Our Work</span>
               </div>
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-white mb-4">
-                Before & After Transformations
+                Our Recent Work
               </h2>
               <p className="text-xl text-gray-400 max-w-3xl mx-auto">
                 See the dramatic difference professional painting makes. Real projects from Massachusetts homes.
@@ -795,25 +793,24 @@ export default function HomePage() {
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {[
-                "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad8f105b511665630cfba.png",
-                "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad89205b511551530c27b.png",
-                "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad7123ccdd6fdb803536b.png",
-                "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad674edb8a28b37d6bce7.png",
-                "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad5cf05b5112dd73058c0.png",
-                "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad3283ccdd6426a027fb6.png",
+                "https://images.pexels.com/photos/6474471/pexels-photo-6474471.jpeg?auto=compress&cs=tinysrgb&w=1200",
+                "https://images.pexels.com/photos/5493653/pexels-photo-5493653.jpeg?auto=compress&cs=tinysrgb&w=1200",
+                "https://images.pexels.com/photos/18369835/pexels-photo-18369835.jpeg?auto=compress&cs=tinysrgb&w=1200",
+                "https://images.pexels.com/photos/7218683/pexels-photo-7218683.jpeg?auto=compress&cs=tinysrgb&w=1200",
+                "https://images.pexels.com/photos/8583735/pexels-photo-8583735.jpeg?auto=compress&cs=tinysrgb&w=1200",
+                "https://images.pexels.com/photos/31544574/pexels-photo-31544574.jpeg?auto=compress&cs=tinysrgb&w=1200",
               ].map((img, i) => (
                 <div key={i} className="group relative rounded-2xl overflow-hidden">
                   <Image
                     src={img}
-                    alt={`Before and After Painting Transformation ${i + 1}`}
+                    alt={`Mass Painters Pro Project ${i + 1}`}
                     width={400}
                     height={300}
                     className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                     <div className="absolute bottom-4 left-4 right-4 flex justify-between">
-                      <span className="bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full">Before</span>
-                      <span className="bg-emerald-500 text-white text-xs font-bold px-3 py-1 rounded-full">After</span>
+                      <span className="bg-emerald-500 text-white text-xs font-bold px-3 py-1 rounded-full">Mass Painters Pro</span>
                     </div>
                   </div>
                 </div>
@@ -1068,11 +1065,11 @@ export default function HomePage() {
                     Get Directions
                   </a>
                   <a
-                    href={`tel:${businessInfo.phoneRaw}`}
+                    href="#quote"
                     className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold py-3 px-5 rounded-full transition-all"
                   >
-                    <Phone size={18} />
-                    Call Now
+                    <Send size={18} />
+                    Get Free Estimate
                   </a>
                 </div>
               </div>
@@ -1174,11 +1171,11 @@ export default function HomePage() {
             <div className="text-center mt-12">
               <p className="text-gray-600 mb-4">Have more questions? We&apos;re here to help.</p>
               <a
-                href={`tel:${businessInfo.phoneRaw}`}
+                href="#quote"
                 className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3 px-6 rounded-full transition-all"
               >
-                <Phone size={18} />
-                Call {businessInfo.phone}
+                <Send size={18} />
+                Get a Free Estimate
               </a>
             </div>
           </div>
@@ -1221,13 +1218,13 @@ export default function HomePage() {
 
                 {/* Phone CTA */}
                 <div className="bg-white/10 rounded-2xl p-6 border border-white/10">
-                  <p className="text-gray-400 mb-2">Or call us directly:</p>
+                  <p className="text-gray-400 mb-2">Ready when you are:</p>
                   <a
-                    href={`tel:${businessInfo.phoneRaw}`}
+                    href="#quote"
                     className="flex items-center gap-3 text-2xl font-bold text-white hover:text-emerald-400 transition-colors"
                   >
-                    <Phone size={28} className="text-emerald-500" />
-                    {businessInfo.phone}
+                    <Send size={28} className="text-emerald-500" />
+                    Get a Free Estimate
                   </a>
                 </div>
               </div>
@@ -1352,9 +1349,9 @@ export default function HomePage() {
                     </span>
                   </li>
                   <li className="flex items-center gap-3">
-                    <Phone size={20} className="text-emerald-500 flex-shrink-0" />
-                    <a href={`tel:${businessInfo.phoneRaw}`} className="text-gray-400 hover:text-emerald-400 transition-colors">
-                      {businessInfo.phone}
+                    <Send size={20} className="text-emerald-500 flex-shrink-0" />
+                    <a href="#quote" className="text-gray-400 hover:text-emerald-400 transition-colors">
+                      Get a Free Estimate
                     </a>
                   </li>
                   <li className="flex items-center gap-3">

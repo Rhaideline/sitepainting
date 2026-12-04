@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import {
-  Phone,
+  Send,
   Shield,
   Star,
   CheckCircle2,
@@ -149,7 +149,7 @@ export default function AboutPage() {
               <div className="relative">
                 <div className="rounded-3xl overflow-hidden shadow-xl">
                   <Image
-                    src="https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad8f105b511665630cfba.png"
+                    src="https://images.pexels.com/photos/6474471/pexels-photo-6474471.jpeg?auto=compress&cs=tinysrgb&w=1200"
                     alt="Mass Painters Pro team"
                     width={600}
                     height={450}
@@ -248,10 +248,10 @@ export default function AboutPage() {
 
               <div className="grid grid-cols-2 gap-4">
                 {[
-                  "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad89205b511551530c27b.png",
-                  "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad7123ccdd6fdb803536b.png",
-                  "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad674edb8a28b37d6bce7.png",
-                  "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad5cf05b5112dd73058c0.png",
+                  "https://images.pexels.com/photos/5493653/pexels-photo-5493653.jpeg?auto=compress&cs=tinysrgb&w=1200",
+                  "https://images.pexels.com/photos/18369835/pexels-photo-18369835.jpeg?auto=compress&cs=tinysrgb&w=1200",
+                  "https://images.pexels.com/photos/7218683/pexels-photo-7218683.jpeg?auto=compress&cs=tinysrgb&w=1200",
+                  "https://images.pexels.com/photos/8583735/pexels-photo-8583735.jpeg?auto=compress&cs=tinysrgb&w=1200",
                 ].map((img, i) => (
                   <div key={i} className="rounded-2xl overflow-hidden shadow-lg">
                     <Image
@@ -320,11 +320,11 @@ export default function AboutPage() {
                 <ArrowRight size={20} />
               </Link>
               <a
-                href={`tel:${businessInfo.phoneRaw}`}
+                href="#quote"
                 className="inline-flex items-center justify-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white font-bold py-4 px-8 rounded-full text-lg transition-all"
               >
-                <Phone size={20} />
-                {businessInfo.phone}
+                <Send size={20} />
+                Get a Free Estimate
               </a>
             </div>
           </div>

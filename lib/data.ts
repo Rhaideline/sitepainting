@@ -1595,7 +1595,7 @@ export const services: Service[] = [
       "Modern color palettes tailored to your preferences",
       "Complete surface repair before any paint is applied"
     ],
-    image: "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad1a7edb8a226dcd5b69f.png"
+    image: "https://images.pexels.com/photos/5691610/pexels-photo-5691610.jpeg?auto=compress&cs=tinysrgb&w=1200"
   },
   {
     slug: "exterior-painting",
@@ -1643,7 +1643,7 @@ export const services: Service[] = [
       "Mildew-resistant primers and paints",
       "Professional caulking and sealing throughout"
     ],
-    image: "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad0ef3ccdd6a866021204.png"
+    image: "https://images.pexels.com/photos/1917849/pexels-photo-1917849.jpeg?auto=compress&cs=tinysrgb&w=1200"
   },
   {
     slug: "cabinet-refinishing",
@@ -1691,7 +1691,7 @@ export const services: Service[] = [
       "On-trend colors that brighten your space",
       "Lighter cabinet colors that open up your kitchen"
     ],
-    image: "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad202edb8a223b9d5c8c9.png"
+    image: "https://images.pexels.com/photos/94865/pexels-photo-94865.jpeg?auto=compress&cs=tinysrgb&w=1200"
   },
   {
     slug: "commercial-painting",
@@ -1739,7 +1739,7 @@ export const services: Service[] = [
       "Flexible scheduling that works around your operations",
       "Efficient crews that complete on time with clean worksite"
     ],
-    image: "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad3283ccdd6426a027fb6.png"
+    image: "https://images.pexels.com/photos/31544574/pexels-photo-31544574.jpeg?auto=compress&cs=tinysrgb&w=1200"
   }
 ];
 
@@ -1822,7 +1822,7 @@ Contact Mass Painters Pro for a free interior painting estimate. We serve 100+ M
     date: "2024-01-15",
     readTime: "8 min read",
     featured: true,
-    image: "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad1a7edb8a226dcd5b69f.png",
+    image: "https://images.pexels.com/photos/5691610/pexels-photo-5691610.jpeg?auto=compress&cs=tinysrgb&w=1200",
     tags: ["interior painting", "massachusetts", "paint tips", "home improvement"]
   },
   {
@@ -1906,7 +1906,7 @@ Contact Mass Painters Pro for a free exterior painting estimate. We use only pre
     date: "2024-01-10",
     readTime: "7 min read",
     featured: true,
-    image: "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad0ef3ccdd6a866021204.png",
+    image: "https://images.pexels.com/photos/1917849/pexels-photo-1917849.jpeg?auto=compress&cs=tinysrgb&w=1200",
     tags: ["exterior painting", "new england", "paint selection", "weather"]
   },
   {
@@ -1985,7 +1985,7 @@ Contact Mass Painters Pro for a free assessment. We'll evaluate your cabinets an
     date: "2024-01-05",
     readTime: "6 min read",
     featured: false,
-    image: "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad202edb8a223b9d5c8c9.png",
+    image: "https://images.pexels.com/photos/94865/pexels-photo-94865.jpeg?auto=compress&cs=tinysrgb&w=1200",
     tags: ["cabinet painting", "kitchen renovation", "cabinet refinishing", "cost comparison"]
   },
   {
@@ -2077,7 +2077,7 @@ Contact Mass Painters Pro for a free color consultation. Our design experts help
     date: "2023-12-28",
     readTime: "7 min read",
     featured: false,
-    image: "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad3283ccdd6426a027fb6.png",
+    image: "https://images.pexels.com/photos/31544574/pexels-photo-31544574.jpeg?auto=compress&cs=tinysrgb&w=1200",
     tags: ["color selection", "paint colors", "massachusetts homes", "interior design"]
   },
   {
@@ -2171,7 +2171,7 @@ Contact Mass Painters Pro for a free consultation. We'll assess your home and pr
     date: "2023-12-20",
     readTime: "6 min read",
     featured: false,
-    image: "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad8f105b511665630cfba.png",
+    image: "https://images.pexels.com/photos/6474471/pexels-photo-6474471.jpeg?auto=compress&cs=tinysrgb&w=1200",
     tags: ["lead paint", "safety", "older homes", "regulations"]
   },
   {
@@ -2277,7 +2277,7 @@ Contact Mass Painters Pro for a free commercial painting estimate. We work with 
     date: "2023-12-15",
     readTime: "5 min read",
     featured: false,
-    image: "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad3283ccdd6426a027fb6.png",
+    image: "https://images.pexels.com/photos/31544574/pexels-photo-31544574.jpeg?auto=compress&cs=tinysrgb&w=1200",
     tags: ["commercial painting", "business", "office painting", "retail"]
   },
   // ============================================
@@ -2387,7 +2387,7 @@ Contact Mass Painters Pro for a free color consultation. Our designers help you 
     date: "2025-01-15",
     readTime: "8 min read",
     featured: true,
-    image: "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad1a7edb8a226dcd5b69f.png",
+    image: "https://images.pexels.com/photos/5691610/pexels-photo-5691610.jpeg?auto=compress&cs=tinysrgb&w=1200",
     tags: ["color trends", "2025", "interior design", "paint colors", "home trends"]
   },
   {
@@ -2525,7 +2525,7 @@ Contact Mass Painters Pro for expert guidance on finishes and textures. We help 
     date: "2025-01-10",
     readTime: "10 min read",
     featured: true,
-    image: "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad202edb8a223b9d5c8c9.png",
+    image: "https://images.pexels.com/photos/94865/pexels-photo-94865.jpeg?auto=compress&cs=tinysrgb&w=1200",
     tags: ["paint finishes", "textures", "interior design", "limewash", "venetian plaster"]
   },
   {
@@ -2703,7 +2703,7 @@ Contact Mass Painters Pro for product guidance specific to your project. We'll h
     date: "2025-01-08",
     readTime: "12 min read",
     featured: true,
-    image: "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad0ef3ccdd6a866021204.png",
+    image: "https://images.pexels.com/photos/1917849/pexels-photo-1917849.jpeg?auto=compress&cs=tinysrgb&w=1200",
     tags: ["paint reviews", "benjamin moore", "sherwin-williams", "premium paint", "paint comparison"]
   },
   {
@@ -2884,7 +2884,7 @@ Contact Mass Painters Pro for a design consultation. We'll help you identify you
     date: "2025-01-05",
     readTime: "11 min read",
     featured: true,
-    image: "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad3283ccdd6426a027fb6.png",
+    image: "https://images.pexels.com/photos/31544574/pexels-photo-31544574.jpeg?auto=compress&cs=tinysrgb&w=1200",
     tags: ["interior design", "design styles", "japandi", "modern farmhouse", "color palettes"]
   }
 ];
@@ -2896,9 +2896,6 @@ Contact Mass Painters Pro for a design consultation. We'll help you identify you
 export const businessInfo = {
   name: "Mass Painters Pro",
   legalName: "Mass Painters Pro LLC",
-  phone: "(774) 341-5233",
-  phoneFormatted: "+1-774-341-5233",
-  phoneRaw: "+17743415233",
   email: "info@masspainterspro.com",
   website: "https://masspainter.pro",
   address: {

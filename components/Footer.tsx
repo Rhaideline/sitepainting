@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Phone, Mail, MapPin, Facebook, Instagram, Linkedin, Youtube } from "lucide-react";
+import { Send, Mail, MapPin, Facebook, Instagram, Linkedin, Youtube } from "lucide-react";
 import { businessInfo, services } from "@/lib/data";
 
 export default function Footer() {
@@ -89,10 +89,10 @@ export default function Footer() {
             <h3 className="text-lg font-bold mb-6">Contact Us</h3>
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
-                <Phone size={20} className="text-emerald-500 flex-shrink-0 mt-1" />
+                <Send size={20} className="text-emerald-500 flex-shrink-0 mt-1" />
                 <div>
-                  <a href={`tel:${businessInfo.phoneRaw}`} className="text-gray-400 hover:text-emerald-400 transition-colors">
-                    {businessInfo.phone}
+                  <a href="#quote" className="text-gray-400 hover:text-emerald-400 transition-colors">
+                    Get a Free Estimate
                   </a>
                 </div>
               </li>

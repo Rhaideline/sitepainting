@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import {
-  Phone,
+  Send,
   MapPin,
   Shield,
   Sun,
@@ -73,7 +73,6 @@ const jsonLd = {
   provider: {
     "@type": "LocalBusiness",
     name: "Mass Painters Pro",
-    telephone: "+1-774-341-5233",
     address: {
       "@type": "PostalAddress",
       streetAddress: "123 Main Street",
@@ -146,11 +145,11 @@ export default function ExteriorPaintingPage() {
                 <ArrowRight size={20} />
               </a>
               <a
-                href="tel:+17743415233"
+                href="#quote"
                 className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-bold py-4 px-8 rounded-full text-lg transition-all border border-white/20"
               >
-                <Phone size={20} />
-                Call Now
+                <Send size={20} />
+                Get Free Estimate
               </a>
             </div>
 
@@ -175,7 +174,7 @@ export default function ExteriorPaintingPage() {
             <div className="relative">
               <div className="rounded-3xl overflow-hidden shadow-2xl shadow-black/30">
                 <Image
-                  src="https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695ad0ef3ccdd6a866021204.png"
+                  src="https://images.pexels.com/photos/1917849/pexels-photo-1917849.jpeg?auto=compress&cs=tinysrgb&w=1200"
                   alt="Exterior painting services in Massachusetts"
                   width={600}
                   height={450}

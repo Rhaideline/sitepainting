@@ -93,7 +93,7 @@ const magazinePages = [
     title: "MASS PAINTERS PRO",
     subtitle: "Bringing 2026 Trends to Your Home",
     content: "Expert color consultation • Premium paint finishes • Massachusetts homes transformed",
-    phone: "(508) 578-9807",
+    phone: "Free Color Consultation",
     image: "https://images.pexels.com/photos/1571452/pexels-photo-1571452.jpeg?auto=compress&cs=tinysrgb&w=800",
   },
 ];

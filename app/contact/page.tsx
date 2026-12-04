@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
-  Phone,
+  Send,
   Mail,
   MapPin,
   Clock,
@@ -15,13 +15,12 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: "Contact Us | Mass Painters Pro - Massachusetts Painting Services",
   description:
-    "Contact Mass Painters Pro for your painting needs in Massachusetts. Get a free estimate, schedule a consultation, or ask a question. Call (774) 341-5233 or fill out our form.",
+    "Contact Mass Painters Pro for your painting needs in Massachusetts. Get a free estimate, schedule a consultation, or ask a question. Fill out our form.",
   keywords: [
     "contact Mass Painters Pro",
     "painting estimate Massachusetts",
     "free painting quote MA",
     "painting consultation Boston",
-    "painters phone number",
     "painting services contact",
   ],
   openGraph: {
@@ -55,7 +54,6 @@ const jsonLd = {
   description:
     "Professional painting services throughout Massachusetts. Interior, exterior, cabinet refinishing, and commercial painting.",
   url: "https://masspainter.pro",
-  telephone: "+1-774-341-5233",
   email: "info@masspainterspro.com",
   address: {
     "@type": "PostalAddress",
@@ -130,15 +128,15 @@ export default function ContactPage() {
           <div className="grid md:grid-cols-3 gap-6">
             {/* Phone */}
             <a
-              href="tel:+17743415233"
+              href="/contact"
               className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover:shadow-lg hover:border-emerald-200 transition-all group"
             >
               <div className="w-14 h-14 bg-emerald-500/10 rounded-xl flex items-center justify-center mb-4 group-hover:bg-emerald-500 transition-colors">
-                <Phone className="text-emerald-600 group-hover:text-white transition-colors" size={28} />
+                <Send className="text-emerald-600 group-hover:text-white transition-colors" size={28} />
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2">Call Us</h3>
-              <p className="text-2xl font-bold text-emerald-600 mb-1">{businessInfo.phone}</p>
-              <p className="text-gray-600 text-sm">We answer calls 7 days a week</p>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">Free Estimate</h3>
+              <p className="text-2xl font-bold text-emerald-600 mb-1">Get a Free Estimate</p>
+              <p className="text-gray-600 text-sm">Use the form below or the chat bubble</p>
             </a>
 
             {/* Email */}

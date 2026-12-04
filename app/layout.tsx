@@ -125,7 +125,6 @@ const jsonLd = {
   description:
     "Top-rated painting professionals serving all of Massachusetts. Interior, exterior painting & cabinet refinishing services.",
   url: "https://masspainter.pro",
-  telephone: businessInfo.phoneFormatted,
   email: businessInfo.email,
   address: {
     "@type": "PostalAddress",
@@ -268,7 +267,18 @@ export default function RootLayout({
         {/* LeadConnector Form Embed Script */}
         <script src="https://link.msgsndr.com/js/form_embed.js" async />
       </head>
-      <body className={inter.className}>{children}</body>
+      <body className={inter.className}>
+        {children}
+        {/* GoHighLevel (Bee Pro Hub) chat widget: set NEXT_PUBLIC_GHL_CHAT_WIDGET_ID in Vercel */}
+        {process.env.NEXT_PUBLIC_GHL_CHAT_WIDGET_ID ? (
+          <script
+            src="https://widgets.leadconnectorhq.com/loader.js"
+            data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js"
+            data-widget-id={process.env.NEXT_PUBLIC_GHL_CHAT_WIDGET_ID}
+            async
+          />
+        ) : null}
+      </body>
     </html>
   );
 }

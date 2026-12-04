@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import {
-  Phone,
+  Send,
   ArrowRight,
   Star,
   Palette,
@@ -657,14 +657,14 @@ export default function MagazinePage() {
               <div className="mt-6 p-4 bg-emerald-500/20 rounded-xl border border-emerald-500/30">
                 <p className="text-emerald-400 text-sm font-medium mb-2">Pro Tip:</p>
                 <p className="text-gray-300 text-sm">
-                  Want to see this color in YOUR home? Call us for a free in-home color consultation!
+                  Want to see this color in YOUR home? Request a free in-home color consultation!
                 </p>
                 <a
-                  href={`tel:${businessInfo.phoneRaw}`}
+                  href="/contact"
                   className="mt-3 inline-flex items-center gap-2 text-emerald-400 hover:text-emerald-300 font-bold text-sm transition-colors"
                 >
-                  <Phone size={14} />
-                  {businessInfo.phone}
+                  <Send size={14} />
+                  Get a Free Estimate
                 </a>
               </div>
             </div>
@@ -997,11 +997,11 @@ export default function MagazinePage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href={`tel:${businessInfo.phoneRaw}`}
+              href="/contact"
               className="inline-flex items-center justify-center gap-2 bg-white text-emerald-600 font-bold py-4 px-8 rounded-full transition-all hover:bg-gray-100 hover:scale-105 shadow-xl"
             >
-              <Phone size={20} />
-              {businessInfo.phone}
+              <Send size={20} />
+              Get a Free Estimate
             </a>
             <Link
               href="/contact"
