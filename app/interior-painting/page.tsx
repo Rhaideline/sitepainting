@@ -420,7 +420,7 @@ export default function InteriorPaintingPage() {
             {cities.slice(0, 24).map((city) => (
               <Link
                 key={city.slug}
-                href={`/ma/${city.slug}/interior-painting`}
+                href={`/${city.slug}/interior-painting`}
                 className="flex items-center gap-2 p-3 bg-gray-50 rounded-xl hover:bg-blue-50 hover:border-blue-200 border border-gray-100 transition-all group"
               >
                 <MapPin size={14} className="text-blue-500 flex-shrink-0" />

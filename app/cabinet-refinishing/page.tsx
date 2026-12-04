@@ -391,7 +391,7 @@ export default function CabinetRefinishingPage() {
             {cities.slice(0, 24).map((city) => (
               <Link
                 key={city.slug}
-                href={`/ma/${city.slug}/cabinet-refinishing`}
+                href={`/${city.slug}/cabinet-refinishing`}
                 className="flex items-center gap-2 p-3 bg-gray-50 rounded-xl hover:bg-amber-50 hover:border-amber-200 border border-gray-100 transition-all group"
               >
                 <MapPin size={14} className="text-amber-500 flex-shrink-0" />

@@ -399,7 +399,7 @@ export default function ExteriorPaintingPage() {
             {cities.slice(0, 24).map((city) => (
               <Link
                 key={city.slug}
-                href={`/ma/${city.slug}/exterior-painting`}
+                href={`/${city.slug}/exterior-painting`}
                 className="flex items-center gap-2 p-3 bg-gray-50 rounded-xl hover:bg-emerald-50 hover:border-emerald-200 border border-gray-100 transition-all group"
               >
                 <MapPin size={14} className="text-emerald-500 flex-shrink-0" />

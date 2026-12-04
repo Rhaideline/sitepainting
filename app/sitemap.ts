@@ -1,5 +1,6 @@
 import { MetadataRoute } from "next";
 import { cities, services, blogArticles } from "@/lib/data";
+import { getLocalHub } from "@/lib/local";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://masspainter.pro";
@@ -75,9 +76,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const dynamicPages: MetadataRoute.Sitemap = [];
 
   cities.forEach((city) => {
+    if (getLocalHub(city.slug)) {
+      dynamicPages.push({ url: `${baseUrl}/${city.slug}`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.85 });
+    }
     services.forEach((service) => {
       dynamicPages.push({
-        url: `${baseUrl}/ma/${city.slug}/${service.slug}`,
+        url: `${baseUrl}/${city.slug}/${service.slug}`,
         lastModified: new Date(),
         changeFrequency: "monthly",
         priority: 0.8,

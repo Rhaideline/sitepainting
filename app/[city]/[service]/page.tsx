@@ -26,6 +26,8 @@ import {
   Building2,
   PaintBucket,
 } from "lucide-react";
+import { getLocalPage } from "@/lib/local";
+import { LocalSections, LocalFaqs, LocalLinks } from "@/components/LocalBody";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
@@ -51,8 +53,9 @@ export async function generateMetadata({
     return { title: "Page Not Found" };
   }
 
-  const title = `${service.name} in ${city.name}, MA | Mass Painters Pro | Free Estimate`;
-  const description = `Top-rated ${service.name.toLowerCase()} in ${city.name}, Massachusetts. Local pros, fast scheduling, 5-year warranty. Serving ${city.county} County. Licensed, insured. Get your free estimate today!`;
+  const localPage = getLocalPage(city.slug, service.slug);
+  const title = localPage ? localPage.title : `${service.name} in ${city.name}, MA | Mass Painters Pro | Free Estimate`;
+  const description = localPage ? localPage.description : `Top-rated ${service.name.toLowerCase()} in ${city.name}, Massachusetts. Local pros, fast scheduling, 5-year warranty. Serving ${city.county} County. Licensed, insured. Get your free estimate today!`;
 
   return {
     title,
@@ -69,7 +72,7 @@ export async function generateMetadata({
     openGraph: {
       title,
       description,
-      url: `https://masspainter.pro/ma/${city.slug}/${service.slug}`,
+      url: `https://masspainter.pro/${city.slug}/${service.slug}`,
       siteName: businessInfo.name,
       locale: "en_US",
       type: "website",
@@ -89,7 +92,7 @@ export async function generateMetadata({
       images: ["https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695a97fe6e700e1a414da216.svg"],
     },
     alternates: {
-      canonical: `https://masspainter.pro/ma/${city.slug}/${service.slug}`,
+      canonical: `https://masspainter.pro/${city.slug}/${service.slug}`,
     },
   };
 }
@@ -97,17 +100,17 @@ export async function generateMetadata({
 // ============================================
 // JSON-LD SCHEMA GENERATOR
 // ============================================
-function generateSchema(city: any, service: any) {
+function generateSchema(city: any, service: any, local?: { faqs: { q: string; a: string }[] }) {
   return {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "LocalBusiness",
-        "@id": `https://masspainter.pro/ma/${city.slug}/${service.slug}#business`,
+        "@id": `https://masspainter.pro/${city.slug}/${service.slug}#business`,
         name: businessInfo.name,
         image: "https://storage.googleapis.com/msgsndr/npwVVdTpo5dMM8CCSeCT/media/695a97fe6e700e1a414da216.svg",
         description: `Professional ${service.name.toLowerCase()} services in ${city.name}, MA`,
-        url: `https://masspainter.pro/ma/${city.slug}/${service.slug}`,
+        url: `https://masspainter.pro/${city.slug}/${service.slug}`,
         email: businessInfo.email,
         address: {
           "@type": "PostalAddress",
@@ -126,19 +129,14 @@ function generateSchema(city: any, service: any) {
           },
         },
         priceRange: "$$",
-        aggregateRating: {
-          "@type": "AggregateRating",
-          ratingValue: businessInfo.rating,
-          reviewCount: businessInfo.reviewCount,
-        },
       },
       {
         "@type": "Service",
-        "@id": `https://masspainter.pro/ma/${city.slug}/${service.slug}#service`,
+        "@id": `https://masspainter.pro/${city.slug}/${service.slug}#service`,
         name: `${service.name} in ${city.name}, MA`,
         description: service.description,
         provider: {
-          "@id": `https://masspainter.pro/ma/${city.slug}/${service.slug}#business`,
+          "@id": `https://masspainter.pro/${city.slug}/${service.slug}#business`,
         },
         areaServed: {
           "@type": "City",
@@ -148,8 +146,8 @@ function generateSchema(city: any, service: any) {
       },
       {
         "@type": "FAQPage",
-        "@id": `https://masspainter.pro/ma/${city.slug}/${service.slug}#faq`,
-        mainEntity: [
+        "@id": `https://masspainter.pro/${city.slug}/${service.slug}#faq`,
+        mainEntity: local ? local.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) : [
           {
             "@type": "Question",
             name: `How much does ${service.name.toLowerCase()} cost in ${city.name}?`,
@@ -195,13 +193,13 @@ function generateSchema(city: any, service: any) {
             "@type": "ListItem",
             position: 3,
             name: city.name,
-            item: `https://masspainter.pro/ma/${city.slug}`,
+            item: `https://masspainter.pro/${city.slug}`,
           },
           {
             "@type": "ListItem",
             position: 4,
             name: service.name,
-            item: `https://masspainter.pro/ma/${city.slug}/${service.slug}`,
+            item: `https://masspainter.pro/${city.slug}/${service.slug}`,
           },
         ],
       },
@@ -248,7 +246,8 @@ export default function CityServicePage({
     notFound();
   }
 
-  const schema = generateSchema(city, service);
+  const local = getLocalPage(city.slug, service.slug);
+  const schema = generateSchema(city, service, local);
   const ServiceIcon = serviceIcons[service.slug] || Paintbrush;
   const colors = serviceColors[service.slug] || serviceColors["interior-painting"];
 
@@ -297,17 +296,15 @@ export default function CityServicePage({
 
                 {/* H1 */}
                 <h1 className="text-4xl md:text-5xl lg:text-6xl font-black text-white leading-[1.1] mb-6">
-                  {service.name} in{" "}
+                  {local ? local.h1 : (<>{service.name} in{" "}
                   <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-emerald-500">
                     {city.name}, MA
-                  </span>
+                  </span></>)}
                 </h1>
 
                 {/* Sub-headline */}
                 <p className="text-xl text-gray-300 mb-8 leading-relaxed">
-                  Professional {service.name.toLowerCase()} services for homes and businesses in {city.name}
-                  and throughout {city.county} County. {businessInfo.yearsInBusiness}+ years of experience,
-                  {businessInfo.projectsCompleted.toLocaleString()}+ projects completed.
+                  {local ? local.lede : `Professional ${service.name.toLowerCase()} services for homes and businesses in ${city.name} and throughout ${city.county} County. ${businessInfo.yearsInBusiness}+ years of experience, ${businessInfo.projectsCompleted.toLocaleString()}+ projects completed.`}
                 </p>
 
                 {/* CTA Buttons */}
@@ -409,6 +406,19 @@ export default function CityServicePage({
             <div className="grid lg:grid-cols-3 gap-12">
               {/* Content */}
               <div className="lg:col-span-2">
+                {local ? (
+                  <>
+                    <div className="mb-10 space-y-5">
+                      {local.intro.map((p, k) => (
+                        <p key={k} className="text-lg text-gray-600 leading-relaxed">{p}</p>
+                      ))}
+                    </div>
+                    <LocalSections sections={local.sections} />
+                    <LocalFaqs faqs={local.faqs} />
+                    <LocalLinks links={local.links} />
+                  </>
+                ) : (
+                  <>
                 {/* Introduction */}
                 <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-6">
                   Professional {service.name} Services in {city.name}
@@ -572,6 +582,8 @@ export default function CityServicePage({
                     </details>
                   ))}
                 </div>
+                  </>
+                )}
               </div>
 
               {/* Sidebar */}
@@ -623,7 +635,7 @@ export default function CityServicePage({
                 return (
                   <Link
                     key={s.slug}
-                    href={`/ma/${city.slug}/${s.slug}`}
+                    href={`/${city.slug}/${s.slug}`}
                     className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover:shadow-lg hover:border-emerald-200 transition-all group"
                   >
                     <div className={`w-12 h-12 ${sColors.bg} rounded-xl flex items-center justify-center mb-4`}>
@@ -685,7 +697,7 @@ export default function CityServicePage({
                   {nearbyCities.map((c) => (
                     <Link
                       key={c.slug}
-                      href={`/ma/${c.slug}/${service.slug}`}
+                      href={`/${c.slug}/${service.slug}`}
                       className="flex items-center gap-2 p-3 bg-gray-50 rounded-xl hover:bg-emerald-50 hover:border-emerald-200 border border-gray-100 transition-all group"
                     >
                       <MapPin size={14} className="text-emerald-500 flex-shrink-0" />
