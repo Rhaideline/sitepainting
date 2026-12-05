@@ -325,6 +325,7 @@ export default function CityServicePage({
                   </a>
                 </div>
 
+{!local && (<>
                 {/* Trust Indicators */}
                 <div className="flex flex-wrap gap-4 text-sm text-gray-400">
                   <div className="flex items-center gap-2 bg-white/5 rounded-full px-4 py-2">
@@ -340,6 +341,7 @@ export default function CityServicePage({
                     <span>{businessInfo.rating}★ Rating</span>
                   </div>
                 </div>
+</>)}
               </div>
 
               {/* Hero Image */}
@@ -355,6 +357,7 @@ export default function CityServicePage({
                       priority
                     />
                   </div>
+{!local && (<>
                   {/* Stats Overlay */}
                   <div className="absolute -bottom-6 -left-6 bg-white rounded-2xl p-4 shadow-xl">
                     <div className="flex items-center gap-3">
@@ -370,12 +373,14 @@ export default function CityServicePage({
                   <div className="absolute -top-4 -right-4 bg-emerald-500 text-white rounded-2xl px-4 py-2 shadow-xl">
                     <div className="text-lg font-bold">{businessInfo.yearsInBusiness}+ Years</div>
                   </div>
+</>)}
                 </div>
               </div>
             </div>
           </div>
         </section>
 
+{!local && (<>
         {/* Trust Bar */}
         <section className="bg-gray-50 border-b border-gray-200 py-6">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -399,6 +404,7 @@ export default function CityServicePage({
             </div>
           </div>
         </section>
+</>)}
 
         {/* Main Content */}
         <section className="py-16 lg:py-24">
